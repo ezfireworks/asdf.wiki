@@ -13,7 +13,11 @@ Take picture of person, fight that person
 First computer bot player fights against is impossible to lose against
 Teaches player how to play game
 
-###Technical and MVP Milestones
+###Technical
 Controls: One button for kick, one button for punch, one button for "special" move
 Scenes: Main Menu, Single player map, Multi-player screen, Arena, Store, Inventory
-Classes/CCB's:
+Classes/CCB's: Player, Computer Bot, Projectiles, Health bar
+
+###MVP Milestones
+Draw all sprites
+
