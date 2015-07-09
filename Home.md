@@ -4,7 +4,7 @@ It's Black Friday! Fight your way through the zombie shoppers to get out of the 
 ###Gameplay Mechanics:
 Core Loop: 
 
-Fight zombie shoppers -> upgrade hero -> shoppers get harder to beat as levels progress
+Fight zombie shoppers -> get coins -> upgrade hero -> new level
 
 Realtime
 
