@@ -1,19 +1,19 @@
 ###Objective:
 Beat your opponent in a 1 on 1 fight!
 
-Gameplay Mechanics:
+###Gameplay Mechanics:
 Core Loop: Fight computer bots -> get coins -> buy hats for character+customize -> buy new items 
            Fight friends -> get coins -> buy hats for character+customize -> buy new items
-Realtime
+###Realtime
 Single and Multiplayer
 Can be a Social game
 Take picture of person, fight that person
 
-Level Design:
+###Level Design:
 First computer bot player fights against is impossible to lose against
 Teaches player how to play game
 
-Technical and MVP Milestones
+###Technical and MVP Milestones
 Controls: One button for kick, one button for punch, one button for "special" move
 Scenes: Main Menu, Single player map, Multi-player screen, Arena, Store, Inventory
 Classes/CCB's:
