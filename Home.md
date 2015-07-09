@@ -1,26 +1,25 @@
 ###Objective:
-Beat your opponent in a 1 on 1 fight!
+It's Black Friday! Fight your way through the zombie shoppers to get out of the store!
 
 ###Gameplay Mechanics:
 Core Loop: 
 
-Fight computer bots -> get coins -> buy hats for character+customize -> buy new items 
+Fight zombie shoppers -> upgrade hero -> shoppers get harder to beat as levels progress
 
-Fight friends -> get coins -> buy hats for character+customize -> buy new items
+Realtime
 
-###Realtime
-Single and Multiplayer
-Can be a Social game
-Take picture of person, fight that person
+Singleplayer
+
+Key aspects: 
 
 ###Level Design:
 First computer bot player fights against is impossible to lose against
 Teaches player how to play game
 
 ###Technical
-Controls: One button for kick, one button for punch, one button for "special" move
-Scenes: Main Menu, Single player map, Multi-player screen, Arena, Store, Inventory
-Classes/CCB's: Player, Computer Bot, Projectiles, Health bar
+Controls: Virtual joystick on left, Three attack buttons on right (punch, kick, special)
+Scenes: Main Menu, Map with different store names, Shopping center to fight in, Inventory
+Classes/CCB's: Player, Computer Bot Zombie Shoppers, Health bar, Special Move Bar
 
 ###MVP Milestones
 Draw all sprites
