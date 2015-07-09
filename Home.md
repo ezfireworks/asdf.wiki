@@ -1,4 +1,4 @@
-Objective:
+###Objective:
 Beat your opponent in a 1 on 1 fight!
 
 Gameplay Mechanics:
