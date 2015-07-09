@@ -12,7 +12,7 @@ Singleplayer
 
 Sidescroller, "special" attack destroys shoppers in a small radius, "special" attack charges up by damaging enemies
 
-Player starts in a store and must fight his way out of it. The salespeople will try to stop his escape and attack him. Attacking enemies charges the player's special move bar, once filled, player can use a strong attack that destroys enemies in a small radius. Player will run into a store, clear wave of salespeople, and move onto next store within the mall.
+Player starts in a store and must fight his way out of it. The salespeople will try to stop his escape and attack him. Attacking enemies charges the player's special move bar, once filled, player can use a strong attack that destroys enemies in a small radius. Player will run into a store, clear wave of salespeople, and move onto next store within the mall. Enemies die from 3 punches, 2 kicks, or 1 special attack.
 
 ###Level Design:
 Infinite scroller, different stores within the mall, game scrolls until reaches a store, stops, waits for player to clear wave, then will scroll onto the next store and stop.
@@ -26,9 +26,15 @@ Controls: Joystick on left to control player movement, Three attack buttons on r
 
 Scenes: Main Menu, Shopping center to fight in 
 
-Classes/CCB's: Player, Computer Bot Zombie Shoppers, Player Health bar, Enemy Health Bar, Player Special Move Bar
+Classes/CCB's: Player, Computer Bot Salespeople, Player Health bar, Enemy Health Bars, Player Special Move Bar
 
-###MVP Milestones
-Week 1: Draw sprites + working main menu
+### MVP Milestones
+Week 1: Make placeholder graphics + working main menu
 
-Week 2: Build + code
+Week 2: Start coding actual gameplay
+
+Week 3: Finish coding actual gameplay, run user tests to see if people actually want to play game
+
+Week 4: Draw graphics
+
+Week 5: Finish drawing graphics, replace placeholder graphics, implement analytics
