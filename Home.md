@@ -10,7 +10,7 @@ Realtime
 
 Singleplayer
 
-Sidescroller, "special" attack destroys shoppers in a small radius, "special" attack charges up by damaging enemies
+Sidescroller, "special" attack destroys salespeople in a small radius, "special" attack charges up by damaging enemies
 
 Player starts in a store and must fight his way out of it. The salespeople will try to stop his escape and attack him. Attacking enemies charges the player's special move bar, once filled, player can use a strong attack that destroys enemies in a small radius. Player will run into a store, clear wave of salespeople, and move onto next store within the mall. Enemies die from 3 punches, 2 kicks, or 1 special attack.
 
